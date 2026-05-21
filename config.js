@@ -2,8 +2,8 @@ require("dotenv").config();
 
 const DEFAULT_MESSAGE =
   "Hoi [Username],\n\n" +
-  "Wij zien dat je nog niet bent ingeschreven voor de Clan War League deze maand in Bruutgeweld!. We zijn deze maand begonnen met inschrijven i.p.v. standaard meedoen, dus even een persoonlijk bericht in het geval dat dit niet duidelijk was/of niet hebt meegekregen. Dit zullen wij in de toekomst blijven doen.\n\n" +
-  "Dit bericht is geautomatiseerd, er waren veel mensen die bericht moesten worden, vraag in de server aan een co-leider als je hulp nodig hebt.";
+  "Wij zien dat je nog niet bent ingeschreven voor de Clan War League deze maand in DL. Inschrijven kan in onze discord server in kanaal #inschrijvingen.\n\n" +
+  "Dit bericht is geautomatiseerd. Vraag in de server aan een co-leider als je hulp nodig hebt.";
 
 function readList(name, fallback = "") {
   return (process.env[name] || fallback)
